@@ -1,0 +1,16 @@
+# QG-TRACK Backend — Phase 1 Dependencies
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Testing
+pytest>=8.3.0,<9.0.0
+httpx>=0.27.0,<1.0.0
+
+# Planned for subsequent phases (installed incrementally starting Phase 2+):
+# Phase 2 (Dataset Ingestion): numpy, pandas, scipy
+# Phase 3 (Graph Construction): networkx
+# Phase 4 (Classical Baseline): scikit-learn, sqlalchemy
+# Phase 5 (Quantum Engine): pennylane

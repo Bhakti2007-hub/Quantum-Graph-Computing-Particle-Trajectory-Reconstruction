@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="QG-TRACK Logo">
+  <rect width="64" height="64" rx="14" fill="#17101D" />
+  <circle cx="32" cy="32" r="24" stroke="#70418A" stroke-width="1.5" stroke-dasharray="4 3" />
+  <circle cx="32" cy="32" r="17" stroke="#F2EDF5" stroke-width="1.75" stroke-opacity="0.9" />
+  <circle cx="32" cy="32" r="9.5" stroke="#70418A" stroke-width="1.25" />
+  <!-- Orbital / helical particle trajectories -->
+  <path d="M32 32 C39 20, 49 16, 54 22" stroke="#8ED13E" stroke-width="2" stroke-linecap="round" />
+  <path d="M32 32 C20 26, 13 31, 12 41" stroke="#E2EF52" stroke-width="1.75" stroke-linecap="round" />
+  <path d="M32 32 C38 43, 33 52, 24 54" stroke="#B9A9BF" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M32 32 C26 19, 28 11, 37 9" stroke="#70418A" stroke-width="1.5" stroke-linecap="round" />
+  <!-- Central collision point -->
+  <circle cx="32" cy="32" r="3" fill="#E2EF52" />
+  <!-- Distinctive parrot-green particle marker -->
+  <circle cx="48.5" cy="19.5" r="3.6" fill="#8ED13E" stroke="#17101D" stroke-width="1.25" />
+  <circle cx="13.5" cy="36.5" r="2.2" fill="#E2EF52" />
+</svg>

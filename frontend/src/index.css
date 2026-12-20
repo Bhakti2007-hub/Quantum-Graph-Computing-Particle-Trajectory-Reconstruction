@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-toxic-black: #17101d;
+  --color-dark-surface: #21182a;
+  --color-deep-purple: #382044;
+  --color-elevated-purple: #30213a;
+  --color-royal-violet: #70418a;
+  --color-parrot-green: #8ed13e;
+  --color-acid-yellow: #e2ef52;
+  --color-main-text: #f2edf5;
+  --color-muted-text: #b9a9bf;
+  --color-light-surface: #f5f1e9;
+  --color-border: #4a3853;
+  --color-error: #e47b73;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-toxic-black);
+    color: var(--color-main-text);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-toxic-black);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Custom instrument scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-toxic-black);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-deep-purple);
+    border: 1px solid var(--color-border);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-royal-violet);
+  }
+}
+
+@layer components {
+  .instrument-panel {
+    background-color: rgba(33, 24, 42, 0.9);
+    border: 1px solid var(--color-border);
+  }
+
+  .instrument-panel-deep {
+    background-color: rgba(56, 32, 68, 0.92);
+    border: 1px solid var(--color-border);
+  }
+
+  .instrument-hairline {
+    border-color: var(--color-border);
+  }
+
+  .tech-label {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.6875rem;
+    line-height: 1rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .corner-ticks {
+    position: relative;
+  }
+
+  .corner-ticks::before,
+  .corner-ticks::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    pointer-events: none;
+    border-color: #8ed13e;
+  }
+
+  .corner-ticks::before {
+    top: -1px;
+    left: -1px;
+    border-top: 2px solid #8ed13e;
+    border-left: 2px solid #8ed13e;
+  }
+
+  .corner-ticks::after {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 2px solid #e2ef52;
+    border-right: 2px solid #e2ef52;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
