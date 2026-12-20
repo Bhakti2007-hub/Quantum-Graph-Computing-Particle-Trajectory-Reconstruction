@@ -18,8 +18,6 @@ It also establishes a research-oriented environment for exploring classical grap
 
 The platform combines interactive detector visualization, graph-based representations, and a modular software architecture for future scientific computing experiments.
 
-> This is an independent academic engineering project inspired by publicly available research directions. It is not an official CERN project or collaboration.
-
 ## 02. The Scientific Challenge
 
 A particle passing through a detector leaves a sequence of measurements across different detector layers. The reconstruction system must identify which measurements could belong to the same particle trajectory.
