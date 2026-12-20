@@ -114,27 +114,7 @@ The project takes inspiration from research into quantum graph neural networks f
 
 The TrackML dataset provides a potential foundation for future experiments involving detector hits and particle identification.
 
-## 08. Application Screenshots
-
-The following screenshots are intended to document the actual running application. Capture them directly from the website and save them in `docs/screenshots/`.
-
-### Main Application
-
-![Main Application](docs/screenshots/overview.png)
-
-### Detector Observatory
-
-![Detector Observatory](docs/screenshots/detector-visualization.png)
-
-### Graph Analysis
-
-![Graph Analysis](docs/screenshots/graph-analysis.png)
-
-### Research Workspace
-
-![Research Workspace](docs/screenshots/experiment-lab.png)
-
-## 09. Project Structure
+## 08. Project Structure
 
 ```text
 Quantum-Graph-Computing/
@@ -167,7 +147,7 @@ Quantum-Graph-Computing/
 └── README.md
 ```
 
-## 10. Local Development
+## 9. Local Development
 
 ### Frontend Setup
 
@@ -191,7 +171,7 @@ uvicorn app.main:app --reload
 
 Use the local URLs printed by the development servers to access the application and backend API.
 
-## 11. Future Development
+## 10. Future Development
 
 The project can be extended through the following research and engineering activities:
 
@@ -203,7 +183,7 @@ The project can be extended through the following research and engineering activ
 - Reproducible algorithm benchmarking.
 - Scientific experiment reports and visualization.
 
-## 12. Engineering Principles
+## 11. Engineering Principles
 
 - Distinguish simulated demonstrations from real detector measurements.
 - Use documented datasets and reproducible methods.
