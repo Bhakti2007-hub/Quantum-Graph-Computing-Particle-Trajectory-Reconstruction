@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QG-TRACK — Quantum Graph Computing for Particle Trajectory Reconstruction
 
 > An independent educational and experimental implementation inspired by research published by CERN's Quantum Technology Initiative. Not affiliated with, endorsed by, or developed by CERN.
@@ -44,3 +45,7 @@ npm run dev
 ```
 
 Open: `http://localhost:5173`
+=======
+# Quantum-Graph-Computing-Particle-Trajectory-Reconstruction
+A quantum-inspired graph computing platform for particle trajectory reconstruction, detector event analysis, graph neural networks, and classical vs. quantum algorithm experimentation using scientific datasets.
+>>>>>>> 758f8f3932441b7b25a5fba73a72d50eb178ee7a
